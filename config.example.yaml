@@ -1,0 +1,16 @@
+# Example configuration only. Values are invented.
+# Never commit real session links or credentials.
+
+# Default patrol interval, in minutes, used when a pointer omits patrol_minutes.
+default_patrol_minutes: 30
+
+# Number of patrol cycles after which an unanswered pointer is escalated.
+escalate_after_cycles: 2
+
+# Pointer shape (commented example):
+# pointers:
+#   - pointer_id: ptr-001
+#     sent_at: "2026-06-01T09:00:00"
+#     patrol_minutes: 30
+#     signal: none          # none | still_thinking | banner_error | context_full | verdict_arrived
+#     resends: 0
